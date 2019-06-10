@@ -16,7 +16,7 @@
 
 content of first and second type
  * ancient hellenistic critics (Aristarchus, Aristophanes, Zenodotus) appear only rarely
- * porpheri/heraclitis: are often cited (although not directly); name of porpheri never appears, but PR does appear and indicates the comments of Porpheri; porpheri scholia appear more often in Omega 1.12
+ * porphyry/heraclitis: are often cited (although not directly); name of porphyry never appears, but PR does appear and indicates the comments of Porphyry; porphyry scholia appear more often in Omega 1.12
 
 content of the third group
  * compiled from the "big etymology"
@@ -26,7 +26,7 @@ Dindorf's work is for the most part diplomatic
  * his goal was to publish VenB
  * does consult some other manuscripts when he deems necessary
 
-porheri scholia appear more often in Omega 1.12 and in the Leiden Manuscript
+porhyry scholia appear more often in Omega 1.12 and in the Leiden Manuscript
 
-porheri's homeric investigations is the work that these comments originate from
+porhyry's homeric investigations is the work that these comments originate from
  this survives in one manuscript including only comments of book 1
