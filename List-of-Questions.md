@@ -1,3 +1,4 @@
 What is the logic behind punctuation in manuscripts?
 Why abbreviate if only one letter is omitted?
-Can you punctuate in the middle of an elided word?
+Is the ability to punctuate in the middle of an elided word attested in other sources?
+
