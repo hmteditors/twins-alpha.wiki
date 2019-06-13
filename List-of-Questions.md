@@ -8,3 +8,5 @@ What does the floating ε abbreviation actually mean?
 
 111r on Upsilon 1.1: What does σωριαν in scholion κ mean?
 
+What is this? (http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_111v_112r@0.4256,0.6984,0.02106,0.01815)
+
