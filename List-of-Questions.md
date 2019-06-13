@@ -10,3 +10,5 @@ What does the floating ε abbreviation actually mean?
 
 What is this? (http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_111v_112r@0.4256,0.6984,0.02106,0.01815)
 
+What is this?? (http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_111v_112r@0.1519,0.7585,0.03197,0.01746)
+
