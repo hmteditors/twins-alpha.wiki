@@ -1,10 +1,10 @@
 [What is the logic behind punctuation in the manuscripts?](https://github.com/hmteditors/twins-alpha/wiki/Question-on-the-Usage-of-Punctuation)
 
+What does the floating ε abbreviation actually mean?
+
 Why abbreviate if only one letter is omitted?
 
 Is the ability to punctuate in the middle of an elided word attested in other sources? (http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_115v_116r@0.4862,0.4100,0.1341,0.03589)
-
-What does the floating ε abbreviation actually mean?
 
 111r on Upsilon 1.1: What does σωριαν in scholion κ mean?
 
