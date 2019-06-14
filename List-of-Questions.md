@@ -2,7 +2,7 @@ What is the logic behind punctuation in manuscripts?
 
 Why abbreviate if only one letter is omitted?
 
-Is the ability to punctuate in the middle of an elided word attested in other sources?
+Is the ability to punctuate in the middle of an elided word attested in other sources? (http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_115v_116r@0.4862,0.4100,0.1341,0.03589)
 
 What does the floating ε abbreviation actually mean?
 
