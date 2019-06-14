@@ -1,6 +1,6 @@
 [What is the logic behind punctuation in the manuscripts?](https://github.com/hmteditors/twins-alpha/wiki/Question-on-the-Usage-of-Punctuation)
 
-What does the floating ε abbreviation actually mean?
+[What does the floating ε abbreviation actually mean?](https://github.com/hmteditors/twins-alpha/wiki/Questionable-abbreviation-alternate-letter-form)
 
 Why abbreviate if only one letter is omitted?
 
