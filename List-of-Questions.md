@@ -1,4 +1,4 @@
-What is the logic behind punctuation in manuscripts?
+What is the logic behind punctuation in manuscripts? Based on comparison between the manuscripts, one phrase can take a variety of punctuation marks. What is punctuated with a high stop in one manuscript can appear as a period or "interrogation mark" in the other. The "interrogation mark" does not actually denote interrogation, as far as we can tell; instances of interrogation, meanwhile, can be marked with a high stop (who can laugh at these things?). Therefore, punctuation probably does not denote what kind of sentence the preceding text is (question, statement, exclamation, etc.). In modern English, the other main function of punctuation is to separate one sentence from another. This apparently also did not pertain to the scribes, as there are several instances of punctuation appearing after one word.
 
 Why abbreviate if only one letter is omitted?
 
