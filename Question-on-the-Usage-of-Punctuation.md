@@ -1,4 +1,4 @@
-What is the logic behind punctuation in manuscripts? Based on comparison between the manuscripts, one phrase can take a variety of punctuation marks. What is punctuated with a high stop in one manuscript can appear as a period or "interrogation mark" in the other. 
+We do not yet understand the scribes' usage of punctuation. Based on comparison between the manuscripts, one phrase can take a variety of punctuation marks. What is punctuated with a high stop in one manuscript can appear as a period or "interrogation mark" in the other. 
 * [Period punctuates end of phrase in Upsilon 1.1](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_111v_112r@0.1255,0.6275,0.09839,0.03215) 
 * ["Interrogation mark" punctuates end of the same phrase in Venetus B](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_116v_117r@0.08990,0.5809,0.1306,0.04368)
 
