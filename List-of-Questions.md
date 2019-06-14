@@ -1,4 +1,4 @@
-[What is the logic behind punctuation in the manuscripts?]
+[What is the logic behind punctuation in the manuscripts?](https://github.com/hmteditors/twins-alpha/wiki/Question-on-the-Usage-of-Punctuation)
 
 Why abbreviate if only one letter is omitted?
 
