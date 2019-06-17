@@ -17,3 +17,5 @@ Why abbreviate if only one letter is omitted?
 [Question about literal strings](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_111v_112r@0.4827,0.7393,0.1877,0.03742)
 
 [Later hand extends comment](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_116v_117r@0.7518,0.3530,0.1212,0.1919)
+
+[Upsilion 1.1 112 recto scholion markers in text are from a later hand.](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_111v_112r) Does not correspond exactly with lines commented on in Venetus B.
