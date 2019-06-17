@@ -14,3 +14,5 @@ Are these two accents? (http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3
 
 Strange mark under the fifth scholion marker on 116v of the Venetus B (http://www.homermultitext.org/ict2/?urn:cite2:hmt:vbbifolio.v1:vb_116v_117r@0.08677,0.2385,0.1249,0.05962)
 
+[Question about literal strings](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_111v_112r@0.4827,0.7393,0.1877,0.03742)
+
