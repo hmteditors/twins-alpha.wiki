@@ -22,3 +22,4 @@ Why abbreviate if only one letter is omitted?
 
 Uncited places around line 150.
 
+Help with scholion ϝ on Upsilon 1.1 112v.http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_112v_113r@0.08537,0.1743,0.3550,0.1950
