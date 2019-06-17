@@ -4,15 +4,15 @@
 
 Why abbreviate if only one letter is omitted?
 
-Is the ability to punctuate in the middle of an elided word attested in other sources? (http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_115v_116r@0.4862,0.4100,0.1341,0.03589)
+[Is the ability to punctuate in the middle of an elided word attested in other sources?](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_115v_116r@0.4862,0.4100,0.1341,0.03589)
 
 111r on Upsilon 1.1: What does σωριαν in scholion κ mean?
 
-What is this? (http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_111v_112r@0.4256,0.6984,0.02106,0.01815)
+[What is this?](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_111v_112r@0.4256,0.6984,0.02106,0.01815)
 
-Are these two accents? (http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_111v_112r@0.1519,0.7585,0.03197,0.01746)
+[Are these two accents?](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_111v_112r@0.1519,0.7585,0.03197,0.01746)
 
-Strange mark under the fifth scholion marker on 116v of the Venetus B (http://www.homermultitext.org/ict2/?urn:cite2:hmt:vbbifolio.v1:vb_116v_117r@0.08677,0.2385,0.1249,0.05962)
+[Strange mark under the fifth scholion marker on 116v of the Venetus B](http://www.homermultitext.org/ict2/?urn:cite2:hmt:vbbifolio.v1:vb_116v_117r@0.08677,0.2385,0.1249,0.05962)
 
 [Question about literal strings](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_111v_112r@0.4827,0.7393,0.1877,0.03742)
 
