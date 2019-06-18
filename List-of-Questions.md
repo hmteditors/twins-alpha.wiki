@@ -32,3 +32,5 @@ How to cite fragment attributed to Aeschylus. comment 10 112v
 [What is the tilde-like mark that appears above the names of the heralds?](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_117v_118r@0.4963,0.3127,0.2297,0.03154)
 
 [Is this supposed to be εστιν?](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_112v_113r@0.7598,0.5127,0.01728,0.01996)
+
+[Assistance needed reading this](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_112v_113r@0.7603,0.6468,0.01737,0.01982)
