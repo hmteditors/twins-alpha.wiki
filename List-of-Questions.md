@@ -27,3 +27,5 @@ Help with scholion ϝ on Upsilon 1.1 112v.http://www.homermultitext.org/ict2/?ur
 How to cite fragment attributed to Aeschylus. comment iota 112v
 
 [Questionable mark under the elision mark.](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_117v_118r@0.5059,0.2588,0.01529,0.02829)
+
+[What is the tilde-like mark that appears above the names of the heralds?](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_117v_118r@0.4963,0.3127,0.2297,0.03154)
