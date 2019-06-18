@@ -11,3 +11,4 @@ Throughout the Upsilon manuscript, we have seen a mark that resembles “ε” a
 [Αχιλλεα](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_111v_112r@0.2190,0.1236,0.02467,0.01746)
 
 [τὸν βασιλέα](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_111v_112r@0.1671,0.6129,0.03825,0.01885)
+[τὴν πρὸς Ἀγαμεμνονα](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_112v_113r@0.5049,0.1775,0.03871,0.02079)
