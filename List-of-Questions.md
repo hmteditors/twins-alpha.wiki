@@ -26,4 +26,4 @@ Help with scholion ϝ on Upsilon 1.1 112v.http://www.homermultitext.org/ict2/?ur
 
 How to cite fragment attributed to Aeschylus. comment iota 112v
 
-Questionable mark under the elision mark.(http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_117v_118r@0.5059,0.2588,0.01529,0.02829)
+[Questionable mark under the elision mark.](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_117v_118r@0.5059,0.2588,0.01529,0.02829)
