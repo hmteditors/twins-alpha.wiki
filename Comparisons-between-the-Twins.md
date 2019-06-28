@@ -9,4 +9,4 @@ The corresponding page of the Venetus B, 121r, appears to have deleted the grave
 Since the grave was written and deleted, we believe that the archetype these two manuscripts are based off of had a grave accent. However, both scribes noticed that the word preceded a high-stop and should instead have an acute. The Upsilon scribe must have decided to simply add an acute while the Venetus scribe made a deletion and replaced the grave with an acute.
 
 
-Looks like cool stuff! Hope the summer's going well, XOXO Brian
+[Looks like cool stuff! Hope the summer's going well, XOXO Brian]
