@@ -34,3 +34,5 @@ How to cite fragment attributed to Aeschylus. comment 10 112v
 [Is this supposed to be εστιν?](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_112v_113r@0.7598,0.5127,0.01728,0.01996)
 
 [Assistance needed reading this](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_112v_113r@0.7603,0.6468,0.01737,0.01982)
+
+[Is this another way to indicate the letter ψ?](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_117v_118r@0.3648,0.1071,0.01802,0.02578) 
