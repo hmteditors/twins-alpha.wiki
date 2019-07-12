@@ -35,4 +35,6 @@ How to cite fragment attributed to Aeschylus. comment 10 112v
 
 [Assistance needed reading this](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_112v_113r@0.7603,0.6468,0.01737,0.01982)
 
+[How do we encode an accent on an elided syllable?](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_119v_120r@0.3089,0.5091,0.1407,0.02481)
+
 
