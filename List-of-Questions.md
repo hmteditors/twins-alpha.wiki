@@ -37,4 +37,6 @@ How to cite fragment attributed to Aeschylus. comment 10 112v
 
 [How do we encode an accent on an elided syllable?](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_119v_120r@0.3089,0.5091,0.1407,0.02481)
 
+[This is marked as an abbreviation, but Dindorf has it as σέ](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_124v_125r@0.1468,0.5207,0.009580,0.01807)
+
 
