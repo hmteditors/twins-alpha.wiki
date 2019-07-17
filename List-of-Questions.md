@@ -44,3 +44,5 @@ How to cite fragment attributed to Aeschylus. comment 10 112v
 [What is this punctuation mark that looks like a ξ?](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_126v_127r@0.3898,0.2465,0.006264,0.01162&urn=urn:cite2:hmt:vbbifolio.v1:vb_126v_127r@0.3898,0.2465,0.006264,0.01162&urn=urn:cite2:hmt:vbbifolio.v1:vb_126v_127r@0.2262,0.6164,0.02045,0.02444)
 
 [Why is the word ἕΰζωνος accented twice? Is this the same mark that appears over μὲν and δέ?](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_121v_122r@0.2816,0.4545,0.02180,0.01677&urn=urn:cite2:hmt:e3bifolio.v1:E3_121v_122r@0.3366,0.5359,0.04638,0.02675&urn=urn:cite2:hmt:e3bifolio.v1:E3_121v_122r@0.2562,0.6567,0.02236,0.02134)
+
+[Why is ἐις marked, and missing its breathing mark?](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_126v_127r@0.3898,0.2465,0.006264,0.01162&urn=urn:cite2:hmt:vbbifolio.v1:vb_126v_127r@0.3898,0.2465,0.006264,0.01162&urn=urn:cite2:hmt:vbbifolio.v1:vb_126v_127r@0.2262,0.6164,0.02045,0.02444&urn=urn:cite2:hmt:vbbifolio.v1:vb_126v_127r@0.3401,0.1672,0.01216,0.01967)
