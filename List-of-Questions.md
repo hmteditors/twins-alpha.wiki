@@ -41,3 +41,4 @@ How to cite fragment attributed to Aeschylus. comment 10 112v
 
 [According to Dindorf, this is περί. It's marked as an abbreviation.](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_125v_126r@0.2089,0.5374,0.01161,0.01717&urn=urn:cite2:hmt:vbbifolio.v1:vb_125v_126r@0.1693,0.4929,0.01769,0.02240&urn=urn:cite2:hmt:vbbifolio.v1:vb_125v_126r@0.1374,0.5802,0.01234,0.01484&urn=urn:cite2:hmt:vbbifolio.v1:vb_125v_126r@0.7937,0.3971,0.01087,0.01571&urn=urn:cite2:hmt:vbbifolio.v1:vb_125v_126r@0.8176,0.7533,0.02027,0.02037) 
 
+[What is this punctuation mark that looks like a ξ?](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_126v_127r@0.3898,0.2465,0.006264,0.01162&urn=urn:cite2:hmt:vbbifolio.v1:vb_126v_127r@0.3898,0.2465,0.006264,0.01162&urn=urn:cite2:hmt:vbbifolio.v1:vb_126v_127r@0.2262,0.6164,0.02045,0.02444)
